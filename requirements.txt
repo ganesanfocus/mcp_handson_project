@@ -1,0 +1,7 @@
+mcp
+jira
+slack_sdk
+google-api-python-client
+google-auth
+requests
+python-dotenv
